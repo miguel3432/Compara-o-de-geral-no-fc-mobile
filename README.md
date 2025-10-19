@@ -1,0 +1,1 @@
+# Compara-o-de-geral-no-fc-mobile
